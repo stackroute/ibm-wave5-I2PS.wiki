@@ -9,7 +9,7 @@ DOMAINS:
 7. Architecture
 8. Entertainment
 
-STAKEHOLDERS: (Education)
+STAKEHOLDERS: (Education), IT Sector
 1. Students
 2. Parents
 3. Teachers
