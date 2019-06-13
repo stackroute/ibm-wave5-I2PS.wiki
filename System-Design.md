@@ -1,30 +1,43 @@
+GENERIC ROLES:
+1. Investor
+2. Accountant
+3. Advisor
+4. Government Liasioning Officer
+5. Transportation Agent
+6. Sales 
+7. Marketing
+8. Ticketing Agent
+
+
 
 * **DOMAINS:**
 1. IT Sector/Startups
+   Sub-domains: Testing
+   Roles : Manual tester
+           Automated tester
+
+   
 2. Tourism
+  Sub-domains: Medical tourism
+  Roles: Travel agents
+         
 
-
-* **STAKEHOLDERS:** 
-- IT sector
-1. Startups
-2. Employees
-3. Government personnel
-4. Any individual(investor/entrepreneur)
-5. Customer
-
-
-
-- Tourism
-1. Tourist guides
-2. Tour agents
-3. Travellers
-4. Government
+  Sub-domain: Spiritual tourism
+  Roles: 
 
 
 
 
-* **USERS:**
-People who are having funds but lack of ideas, Investors.
+
+
+
+
+* **ACTORS:**
+1. Product owner
+1. Investors.
+2. Innovators
+3. Service providers
+4. 
 
 
 * **EXPERIENCES**
@@ -34,13 +47,17 @@ People who are having funds but lack of ideas, Investors.
   3. 
   4.
 
--Investor:
- 1. What if the Investor searches for skilled person but he/she is not available in preferred location. 
- 2. What if Investor found a person but the cost is too high.
- 3. What if Innovator is cancelling the contract.
- 4. What if the investor gets a skilled person but his/her information is fake/incomplete.
+
+-Financier:
+ 1. What if the financier does not earn any profit?
+2. What if the return of benefit exceeds the defined timeline?
+3. What if the proposed project fails?
+
+
 
 -Innovator:
+1. What if he/she does not get any financier?
+2. What if he/she does not get any service provider?
  1. What if Investor is cancelling the contract.
  2. What if the Investor is not genuine.
  3. 
