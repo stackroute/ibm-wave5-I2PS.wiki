@@ -11,4 +11,5 @@
 10. PRODUCT : An output that can be offered to a investor to solve his/her problem.
 11. PLATFORM : A plan where the investors problems will get solved by the innovators.
 12. SERVICE PROVIDERS : Any individual or group who provides the services based on the investor's requirements.
+13. RATE_PER_HOUR : The proposed payment by the innovator to work on a project for per hour.
 
