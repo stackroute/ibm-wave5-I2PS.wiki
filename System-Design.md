@@ -18,8 +18,8 @@ GENERIC ROLES:
   
 * **SUBDOMAINS**
   *  IT Sector-  
-     1.Testing
-     2.Application Development
+     1. Testing
+     2. Application Development
      3.Hardware Development
      4.Networking
      
@@ -48,6 +48,14 @@ GENERIC ROLES:
     5.Travel consultant
     6.Language tranlator
     7.Trainer
+    8.appointment scheduler
+    9.Specially trained 
+    10.Medical records transfer agent
+    11.patient care coordinator
+    12.Wildlife guide
+    13.Outdoor activity manager
+    14.Scuba driver
+    15.Lifeguard
 
 
 * **ACTORS:**
