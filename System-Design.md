@@ -1,5 +1,5 @@
 GENERIC ROLES:
-1. Investor
+1. Investor/ Financier
 2. Accountant
 3. Advisor
 4. Government Liasioning Officer
@@ -19,51 +19,73 @@ GENERIC ROLES:
 * **SUBDOMAINS**
   *  IT Sector-  
      1. Testing
+        ROLES: Manual Tester
+               Automation Tester
+               API Tester
+               QA Tester
+
      2. Application Development
+        ROLES: Full Stack Developer
+               Android Developer
+               Java Developer
+               Angular Developer
+               MEAN Stack Developer
+               .NET Developer
+               IoS Developer
+               Front End Developer
+
      3.Hardware Development
+       ROLES: Hardware Developer
+              Hardware Design Engineer
+              Hardware Requirements System Engineer
+              Embedded System Engineer
+              
      4.Networking
      
    *  Tourism-
       1.Medical Tourism
-      2.Sports Tourism
-      3.Cultural Tourism
-      4.Wildlife Tourism
-  
-* ** ROLES ** 
-  *  IT Sector-
-     1.Java full stack developer
-     2.Front end developer
-     3.Manual Tester
-     4.Automation Tester
-     5.Project manager
-     6.Database Administrator
-     7.Hardware engineer
-     8.Network engineer
+        ROLES: Medical records transfer agent
+               Specially trained physicians
+               Patient Care Coordinator
+               Specially trained nurse/hospital staff
+               Appointment Scheduler
 
- *  Tourism-
+      2.Sports Tourism
+        ROLES: Trainer
+               Education Manager
+               Sports guide
+
+      3.Business Tourism
+        ROLES: Business Analyst
+               Business Appointment Scheduler
+
+      4.Wildlife Tourism
+        ROLES: Wildlife guide
+               Outdoor activity manager
+
+      5. Water/Coastal Tourism
+         ROLES: Scuba diver
+                Lifeguard
+                Coastal Trainer
+               
+  
+**GENERIC ROLES IN TOURISM**
     1.Travel guide
     2.Travel agent
-    3.photographer
+    3.Photographer
     4.Tour manager
     5.Travel consultant
-    6.Language tranlator
-    7.Trainer
-    8.appointment scheduler
-    9.Specially trained 
-    10.Medical records transfer agent
-    11.patient care coordinator
-    12.Wildlife guide
-    13.Outdoor activity manager
-    14.Scuba driver
-    15.Lifeguard
+    6.Language translator
+   
+ 
 
 
 * **ACTORS:**
 1. Product owner
-1. Investors.
 2. Innovators
 3. Service providers
-4. 
+4. Financier
+
 
 
 * **EXPERIENCES**
@@ -84,17 +106,10 @@ GENERIC ROLES:
 -Innovator:
 1. What if he/she does not get any financier?
 2. What if he/she does not get any service provider?
- 1. What if the Investor is canceling the contract.
+ 1. What if the Investor is cancelling the contract.
  2. What if the Investor is not genuine.
   
  
     
  
 
-* **PROBLEMS:**
-1. Stakeholder generalized problem.
-2. Whose lives are impacted
-3. Should we provide all the services or just an interaction between investor and innovator
-4. If tourist visits some place, the owner of that place will also get profited and affected they are stakeholders or not? 
-5. We can suggest more people rather than just 1 person for one role. 
- 
