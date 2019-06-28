@@ -37,10 +37,9 @@
        domain: String,
        subdomain: String,
        budget:double,
-       timeLimit: String,
-       preferred Location: String,
        requirements(Role):map<role, no>,
-       posted-by: string(userName)
+       posted-by: string(userName),
+       timestamp: time
        }
 
      
